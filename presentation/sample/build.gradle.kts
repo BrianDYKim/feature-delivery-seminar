@@ -46,6 +46,7 @@ android {
 dependencies {
     // internal dependencies
     implementation(project(":commons:ui"))
+    implementation(project(":commons:utils"))
 
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)
