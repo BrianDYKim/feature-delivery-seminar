@@ -18,7 +18,7 @@ import org.techmixer.brian.presentation.sample.screen.main.enums.AppDestinations
 
 @PreviewScreenSizes
 @Composable
-fun Main2ActivityScreen() {
+fun MainActivityScreen() {
     var currentDestination by rememberSaveable { mutableStateOf(AppDestinations.HOME) }
 
     NavigationSuiteScaffold(

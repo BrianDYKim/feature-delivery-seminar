@@ -4,7 +4,7 @@ import androidx.activity.viewModels
 import androidx.compose.runtime.Composable
 import dagger.hilt.android.AndroidEntryPoint
 import org.techmixer.brian.commons.ui.base.BaseActivity
-import org.techmixer.brian.presentation.sample.screen.main.screen.Main2ActivityScreen
+import org.techmixer.brian.presentation.sample.screen.main.screen.MainActivityScreen
 import org.techmixer.brian.presentation.sample.screen.main.viewModel.MainViewModel
 import org.techmixer.brian.commons.ui.theme.FeatureDeliverySeminarTheme
 
@@ -15,7 +15,7 @@ class MainActivity: BaseActivity<MainViewModel>() {
     @Composable
     override fun ActivityScreen() {
         FeatureDeliverySeminarTheme {
-            Main2ActivityScreen()
+            MainActivityScreen()
         }
     }
 }
