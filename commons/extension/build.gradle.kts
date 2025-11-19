@@ -1,5 +1,5 @@
 plugins {
-    alias(libs.plugins.android.application)
+    alias(libs.plugins.android.library)
     alias(libs.plugins.kotlin.android)
 }
 
@@ -10,11 +10,8 @@ android {
     }
 
     defaultConfig {
-        applicationId = "org.techmixer.brian.commons.extension"
         minSdk = 28
         targetSdk = 36
-        versionCode = 1
-        versionName = "1.0"
     }
 
     buildTypes {
